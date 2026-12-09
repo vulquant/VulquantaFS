@@ -1468,12 +1468,7 @@ export default function ConfigGenerator() {
                 VulquantaFS server will be at{" "}
                 <code>
                   http://{config.vulquantafs.server.host}:{config.vulquantafs.server.port}
-                </code>{" "}
-                {"("}Used in the{" "}
-                <a href={`${PAGES_URL}/telegram-mini-app/`}>
-                  <u>Telegram Mini App</u>
-                </a>
-                {")"}.
+                </code>.
               </Typography>
             </FormSection>
 

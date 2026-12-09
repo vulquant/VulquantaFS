@@ -16,12 +16,20 @@ the fact on the commits that shipped them.
 
 ## [Unreleased]
 
+### Removed
+
+- The Telegram Mini App: its web frontend under
+  `vulquantafs-gh-pages/app/telegram-mini-app/`, the `vulquantafs-fe` image
+  (`Dockerfile.frontend` and `vulquantafs-fe-nginx.conf`), and the two Manager
+  API routes that existed only for it: `GET /api/message/{channel_id}/{message_id}`
+  and `POST /api/import`, together with `Ops.import_from_existing_file_message`.
+  The Telegram storage backend itself is unchanged.
+
 ### Added
 
 - A project logo, now visible across the project: in the README, as the
   favicon, navbar logo, docs hero image and social card of the
-  documentation site, and on the web frontend's landing page and the
-  Telegram Mini App login screen.
+  documentation site, and on the web frontend's landing page.
 - Git-backed metadata stores (GitHub and GitLab, tree layout) take a new
   `squash_history_max_commits` setting (default `0`, off). Once the
   branch's commit history grows past it, the periodic heal rewrites the

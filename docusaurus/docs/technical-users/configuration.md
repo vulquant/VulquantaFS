@@ -186,7 +186,7 @@ Main application parameters:
 - **`users`**: User accounts for WebDAV and SFTP authentication.
   - `readonly: true`: Users can list and download, but upload/delete operations return permission denied.
   - When `users` is empty, every login is served as a read-only `anonymous` user. SFTP needs no credentials then; HTTP/WebDAV still requires an `Authorization` header, but accepts any credentials in it.
-- **`jwt`** *(required)*: Bearer-token settings used by the Manager API, the Telegram Mini App and WebDAV clients that log in via `POST /login` (see [Management API](./management-api.md)). This section has no default; the config loader refuses to start without it.
+- **`jwt`** *(required)*: Bearer-token settings used by the Manager API and WebDAV clients that log in via `POST /login` (see [Management API](./management-api.md)). This section has no default; the config loader refuses to start without it.
   - `secret` *(string)*: Secret used to sign the tokens. Use a long random string.
   - `algorithm` *(string)*: JWT signing algorithm (e.g. `HS256`).
   - `life` *(int)*: Token lifetime in seconds (`604800` = 7 days in `demo-config.yaml`).

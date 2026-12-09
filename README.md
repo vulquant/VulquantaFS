@@ -36,7 +36,6 @@ server.
 * Optional RAID-1-style channel redundancy with automatic failover
 * Optional local disk cache with write-back uploads and multi-source
   downloads
-* Telegram Mini App with a file explorer and background task management
 
 ## Getting started
 
@@ -62,7 +61,7 @@ server.
 | Mirroring, redundancy and the promotion runbook | [Redundancy, Mirroring & Disaster Recovery](https://vulcanosoftware.github.io/VulquantaFS/docs/technical-users/redundancy-and-mirroring/) |
 | Local cache, transfer tuning and large folders | [Local Cache & Performance Tuning](https://vulcanosoftware.github.io/VulquantaFS/docs/technical-users/cache-and-performance/) |
 | At-rest encryption, master salt and passphrase | [Security & At-Rest Encryption](https://vulcanosoftware.github.io/VulquantaFS/docs/technical-users/encryption/) |
-| Manager API and Telegram Mini App | [Management API](https://vulcanosoftware.github.io/VulquantaFS/docs/technical-users/management-api/) · [Telegram Mini App](https://vulcanosoftware.github.io/VulquantaFS/docs/users/mini-app/) |
+| Manager API | [Management API](https://vulcanosoftware.github.io/VulquantaFS/docs/technical-users/management-api/) |
 | Deployment with Docker, compose, systemd or Kubernetes | [Deployment](https://vulcanosoftware.github.io/VulquantaFS/docs/technical-users/deployment/) |
 | Fork setup: publish under your own name | [Fork Setup & Self-Publishing](https://vulcanosoftware.github.io/VulquantaFS/docs/developers/fork-setup/) |
 | Questions and known issues | [FAQ](https://vulcanosoftware.github.io/VulquantaFS/docs/users/faq/) |

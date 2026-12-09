@@ -9,8 +9,6 @@ from vulquantafs.reqres import (
     FileMessageFromBuffer,
     FileMessageFromPath,
     FileMessageFromStream,
-    FileMessageImported,
-    MessageRespWithDocument,
     UploadableFileMessage,
 )
 from vulquantafs.tasks import create_upload_task
@@ -286,22 +284,6 @@ class Ops:
                 size=size,
             ),
             journal_file_ref=journal_file_ref,
-        )
-
-    async def import_from_existing_file_message(
-        self, message: MessageRespWithDocument, remote: str
-    ) -> TGFSFileDesc:
-        self._validate_path(remote)
-        dirname, basename = os.path.dirname(remote), os.path.basename(remote)
-        d = self.cd(dirname)
-
-        return await self._client.file_api.upload(
-            d,
-            FileMessageImported.new(
-                name=basename,
-                size=message.document.size,
-                message_id=message.message_id,
-            ),
         )
 
     async def download(
